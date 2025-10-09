@@ -25,7 +25,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   const initialCount = 8;
 
-  // نمایش اولیه
+ 
   function showInitialPlaces() {
     placesContainer.innerHTML = "";
     allPlaces.forEach((place, index) => {
@@ -43,7 +43,7 @@ document.addEventListener("DOMContentLoaded", () => {
       showInitialPlaces();
       viewAllBtn.textContent = "View all";
     } else {
-      // نمایش همه آیتم‌ها
+      
       placesContainer.innerHTML = "";
       allPlaces.forEach(place => placesContainer.appendChild(place));
       viewAllBtn.textContent = "View less";

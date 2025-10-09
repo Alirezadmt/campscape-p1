@@ -1,4 +1,4 @@
-// destination_advanced.js - نسخه حرفه‌ای با انیمیشن و پارالکس
+
 
 document.addEventListener('DOMContentLoaded', () => {
     const destinations = [
@@ -36,7 +36,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 </div>
             `;
             destinationGrid.appendChild(card);
-            setTimeout(() => card.classList.add('show'), 100); // fade in animation
+            setTimeout(() => card.classList.add('show'), 100); 
         });
 
         if (itemsToShow.length >= filtered.length) {
@@ -86,7 +86,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
-    // پارالکس ساده برای هِرو
+   
     const hero = document.querySelector('header');
     window.addEventListener('scroll', () => {
         let offset = window.pageYOffset;

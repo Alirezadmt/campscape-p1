@@ -1,4 +1,4 @@
-// ===== تب‌ها =====
+// ===== tabs=====
 const tabBtns = document.querySelectorAll(".tab-btn");
 const authForms = document.querySelectorAll(".auth-form");
 const togglePasswords = document.querySelectorAll(".toggle-password");

@@ -51,7 +51,7 @@ if (readMoreLinks.length > 0) {
 
       localStorage.setItem("selectedPlace", JSON.stringify({ imgSrc, title }));
 
-      window.location.href = "destination.html";
+      window.location.href = "html/destination.html";
     });
   });
 }
