@@ -1,0 +1,182 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #ed9a1e 0%, #b63e1c 50%, #f3ee39 100%);
+}
+
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  padding: 1rem;
+}
+
+.auth-card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  border-radius: 20px;
+  padding: 2rem;
+  width: 100%;
+  max-width: 420px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: #fff;
+}
+
+.auth-tabs {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 1.5rem;
+}
+
+.tab-btn {
+  flex: 1;
+  padding: 0.8rem 0;
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-weight: 600;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.3);
+  transition: 0.3s;
+  color: #fff;
+}
+
+.tab-btn.active {
+  border-bottom-color: #fff;
+  color: #fff;
+}
+
+.auth-form {
+  display: none;
+  flex-direction: column;
+  color: #fff;
+}
+
+.auth-form.active {
+  display: flex;
+  animation: fadeIn 0.4s ease;
+}
+
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(-10px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+/* ==================== Input Group ==================== */
+.input-group {
+  position: relative;
+  margin-bottom: 1.8rem;
+}
+
+.input-group input {
+  width: 90%;
+  padding: 0.8rem 2.8rem 0.8rem 0.8rem; 
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 12px;
+  outline: none;
+  font-size: 1rem;
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+}
+
+.input-group input::placeholder {
+  color: transparent;
+}
+
+.input-group label {
+  position: absolute;
+  top: 50%;
+  left: 0.8rem;
+  transform: translateY(-50%);
+  pointer-events: none;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 1rem;
+  transition: 0.2s;
+  background: transparent;
+  padding: 0 4px;
+}
+
+.input-group input:focus + label,
+.input-group input:not(:placeholder-shown) + label {
+  top: -8px;
+  left: 0.6rem;
+  font-size: 0.75rem;
+  color: #fff;
+}
+
+/* ==================== Toggle Password ==================== */
+.toggle-password {
+  position: absolute;
+  top: 50%;
+  right: 10px;
+  transform: translateY(-50%);
+  cursor: pointer;
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.7);
+  user-select: none;
+  z-index: 2;
+}
+
+
+.input-group .form-error {
+  position: absolute;
+  bottom: -1.2rem; 
+  left: 0;
+  font-size: 0.85rem;
+  color: #ba0e0e;
+  margin: 0;
+}
+
+/* ==================== Buttons ==================== */
+button[type="submit"] {
+  padding: 0.8rem;
+  background: rgba(255, 255, 255, 0.25);
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 600;
+  margin-top: 0.5rem;
+  transition: 0.3s;
+  backdrop-filter: blur(10px);
+}
+
+button[type="submit"]:hover {
+  background: rgba(255, 255, 255, 0.35);
+}
+
+button[type="submit"]:disabled {
+  background: rgba(255, 255, 255, 0.1);
+  cursor: not-allowed;
+}
+
+/* ==================== Switch Tab ==================== */
+.switch-tab {
+  color: #fff;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+/* ==================== Errors & Success ==================== */
+.form-error {
+  color: #ba0e0e;
+  font-size: .95rem;
+  margin-top: 0.2rem;
+}
+
+.input-error {
+  border-color: #ff6b6b;
+}
+
+.form-success {
+  color: #b0ffb0;
+  font-size: 0.9rem;
+  margin-top: 0.5rem;
+  text-align: center;
+}

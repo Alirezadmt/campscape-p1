@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery Ultra</title>
+  <link rel="stylesheet" href="../styles/reset.css">
+  <link rel="stylesheet" href="../styles/fonts.css">
+  <link rel="stylesheet" href="../styles/grid.css">
+  <link rel="stylesheet" href="../styles/app.css">
+  <link rel="stylesheet" href="../styles/responsive.css">
+  <link rel="stylesheet" href="../styles/gallery.css">
+</head>
+<body>
+
+ <header class="header-new">
+    <div class="container">
+        <nav class="nav">
+            <div class="nav__wrapper">
+                <a href="#" class="app-logo">
+                    <img src="/images/svgs/logo.svg" alt="Camping Web" class="app-logo__img">
+                </a>
+                <ul class="menu">
+                    <li class="menu__item">
+                        <a href="/html/index.html" class="menu__link ">Home</a>
+                    </li>
+                    <li class="menu__item">
+                        <a href="/html/destination.html" class="menu__link ">Destination</a>
+                    </li>
+                    <li class="menu__item">
+                        <a href="#" class="menu__link menu__link--active">Gallery</a>
+                    </li>
+                   
+                    <li class="menu__item">
+                        <a href="#" class="menu__link">Events</a>
+                    </li>
+                    <li class="menu__item">
+                        <a href="#" class="menu__link">Blog</a>
+                    </li>
+                    <li class="menu__item">
+                        <a href="#" class="menu__link">About</a>
+                    </li>
+                    <li class="menu__item">
+                        <a href="#" class="menu__link">Contact us</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="nav-menu">
+                <h2 class="nav-menu__title">Camping Website</h2>
+                <ul class="mobile-menu">
+                    <li class="mobile-menu__item">
+                        <a href="../html/index.html" class="mobile-menu__link">Home</a>
+                    </li>
+                    <li class="mobile-menu__item">
+                        <a href="../html/destination.html" class="mobile-menu__link">Destination</a>
+                    </li>
+                    
+                    <li class="mobile-menu__item">
+                        <a href="#" class="mobile-menu__link">Events</a>
+                    </li>
+                    <li class="mobile-menu__item">
+                        <a href="#" class="mobile-menu__link">Blog</a>
+                    </li>
+                    <li class="mobile-menu__item">
+                        <a href="#" class="mobile-menu__link">Gallery</a>
+                    </li>
+                    <li class="mobile-menu__item">
+                        <a href="#" class="mobile-menu__link">About</a>
+                    </li>
+                    <li class="mobile-menu__item">
+                        <a href="#" class="mobile-menu__link">Contact us</a>
+                    </li>
+                </ul>
+                <div class="nav-menu__links">
+                    <a href="../html/auth.html" class="nav-menu__link">Sign up</a>
+                    <a href="../html/auth.html" class="nav-menu__link nav-menu__link--border">Sign in</a>
+                </div>
+            </div>
+            <div class="nav__links">
+                <a href="../html/auth.html" class="nav__link">Sign up</a>
+                <a href="../html/auth.html" class="nav__link nav__link--border">Sign in</a>
+            </div>
+            <div class="nav__btn">
+                <span class="nav__btn-line"></span>
+            </div>
+        </nav>
+        <div class="header-content">
+  <h1 class="header-content__title">Moments Captured in Time</h1>
+  <p class="header-content__caption">
+    Every picture tells a story — from misty mornings in the mountains to golden sunsets by the sea. Discover the beauty that awaits you.
+  </p>
+  <a href="#" class="btn header-content__link">Explore the Gallery</a>
+</div>
+
+    </div>
+</header>
+
+  <main class="gallery-main container">
+
+    <!-- ===== Parallax Slider ===== -->
+    <div class="slider">
+      <div class="slides">
+        <img src="/images/destination/s1.jpg" alt="Slide 1" class="slide">
+        <img src="/images/destination/s2.jpg" alt="Slide 2" class="slide">
+        <img src="/images/destination/s3.jpg" alt="Slide 3" class="slide">
+        <img src="/images/destination/s4.jpg" alt="Slide 4" class="slide">
+        <img src="/images/destination/s5.jpg" alt="Slide 5" class="slide">
+        <img src="/images/destination/s6.jpg" alt="Slide 6" class="slide">
+        <img src="/images/destination/s7.jpg" alt="Slide 7" class="slide">
+        <img src="/images/destination/s8.jpg" alt="Slide 8" class="slide">
+        <img src="/images/destination/s9.jpg" alt="Slide 9" class="slide">
+        <img src="/images/destination/s10.jpg" alt="Slide 10" class="slide">
+        <img src="/images/destination/s11.jpg" alt="Slide 11" class="slide">
+      </div>
+      <button class="prev">&#10094;</button>
+      <button class="next">&#10095;</button>
+    </div>
+
+    <!-- ===== Grid Gallery ===== -->
+    <div class="gallery-grid">
+  <div class="gallery-item" data-title="Sunset Camping">
+    <img src="/images/gallery/sunset.jpg" alt="Sunset Camping">
+    <div class="overlay">
+      <h3>Sunset Camping</h3>
+    </div>
+    <p class="gallery-desc">
+      Watch the golden sun melt into the horizon as you relax beside your cozy tent. A peaceful evening filled with nature’s colors and calm.
+    </p>
+  </div>
+
+  <div class="gallery-item" data-title="Forest Adventure">
+    <img src="/images/gallery/forest.jpg" alt="Forest Adventure">
+    <div class="overlay">
+      <h3>Forest Adventure</h3>
+    </div>
+    <p class="gallery-desc">
+      Step into the heart of the forest where every trail leads to a new discovery — fresh air, hidden waterfalls, and endless serenity.
+    </p>
+  </div>
+
+  <div class="gallery-item" data-title="Mountain Escape">
+    <img src="/images/gallery/mountain.jpg" alt="Mountain Escape">
+    <div class="overlay">
+      <h3>Mountain Escape</h3>
+    </div>
+    <p class="gallery-desc">
+      Breathe in the crisp mountain air and lose yourself among majestic peaks. Perfect for dreamers seeking peace above the clouds.
+    </p>
+  </div>
+
+  <div class="gallery-item" data-title="Lake View">
+    <img src="/images/gallery/lake.jpg" alt="Lake View">
+    <div class="overlay">
+      <h3>Lake View</h3>
+    </div>
+    <p class="gallery-desc">
+      Reflect on calm waters as you watch the sunlight dance on the lake’s surface. A picture-perfect escape into tranquility.
+    </p>
+  </div>
+
+  <div class="gallery-item" data-title="Night Campfire">
+    <img src="/images/gallery/nightfire.jpg" alt="Night Campfire">
+    <div class="overlay">
+      <h3>Night Campfire</h3>
+    </div>
+    <p class="gallery-desc">
+      Gather around the campfire under a sky full of stars. Warm stories, laughter, and the crackling fire create timeless memories.
+    </p>
+  </div>
+
+  <div class="gallery-item" data-title="Tent Stay">
+    <img src="/images/gallery/tent.jpg" alt="Tent Stay">
+    <div class="overlay">
+      <h3>Tent Stay</h3>
+    </div>
+    <p class="gallery-desc">
+      Sleep under the stars in comfort and style. Wake up to the sound of birds and the beauty of untouched nature all around you.
+    </p>
+  </div>
+   <div class="gallery-item" data-title="Tent Stay">
+    <img src="/images/gallery/mountain2.jpg" alt="Tent Stay">
+    <div class="overlay">
+      <h3>mountain Stay</h3>
+    </div>
+    <p class="gallery-desc">
+       Immerse yourself in the serene beauty of towering peaks and lush valleys. A perfect retreat for adventurers and nature lovers seeking tranquility and breathtaking views.
+    </p>
+  </div>
+   <div class="gallery-item" data-title="Tent Stay">
+    <img src="/images/gallery/fire.jpg" alt="Tent Stay">
+    <div class="overlay">
+      <h3>Fire Camp</h3>
+    </div>
+    <p class="gallery-desc">
+      Gather around the crackling fire as stories and laughter fill the night. Perfect for cozy evenings, marshmallow roasting, and unforgettable memories under the stars.
+    </p>
+  </div>
+</div>
+
+  </main>
+
+  <!-- ===== Lightbox ===== -->
+  <div id="lightbox" class="lightbox">
+    <span class="close">&times;</span>
+    <img class="lightbox-img" src="" alt="">
+    <h3 class="lightbox-title"></h3>
+  </div>
+
+  <script src="../scripts/gallery.js"></script>
+  <script src="../scripts/app.js"></script>
+</body>
+</html>

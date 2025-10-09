@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign In / Sign Up</title>
+  <link rel="stylesheet" href="../styles/auth.css">
+</head>
+<body>
+
+ <div class="auth-container">
+  <div class="auth-card">
+    
+    <!-- Tabs -->
+    <div class="auth-tabs">
+      <button class="tab-btn active" data-target="signin">Sign In</button>
+      <button class="tab-btn" data-target="signup">Sign Up</button>
+    </div>
+
+    <!-- Sign In Form -->
+    <form id="signin" class="auth-form active">
+      <h2>Welcome Back</h2>
+
+      <div class="input-group">
+        <input type="email" name="email" required placeholder=" ">
+        <label>Email</label>
+      </div>
+      <div class="input-group">
+        <input type="password" name="password" required placeholder=" ">
+        <label>Password</label>
+        <span class="toggle-password">👁️</span>
+      </div>
+
+      <button type="submit">Sign In</button>
+      <p>Don't have an account? <a href="#" class="switch-tab" data-target="signup">Sign Up</a></p>
+    </form>
+
+    <!-- Sign Up Form -->
+    <form id="signup" class="auth-form">
+      <h2>Create Account</h2>
+
+      <div class="input-group">
+        <input type="text" name="fullname" required placeholder=" ">
+        <label>Full Name</label>
+      </div>
+      <div class="input-group">
+        <input type="email" name="email" required placeholder=" ">
+        <label>Email</label>
+      </div>
+      <div class="input-group">
+        <input type="password" name="password" required placeholder=" ">
+        <label>Password</label>
+        <span class="toggle-password">👁️</span>
+      </div>
+      <div class="input-group">
+        <input type="password" name="confirm_password" required placeholder=" ">
+        <label>Confirm Password</label>
+        <span class="toggle-password">👁️</span>
+      </div>
+
+      <button type="submit">Sign Up</button>
+      <p>Already have an account? <a href="#" class="switch-tab" data-target="signin">Sign In</a></p>
+    </form>
+
+    <div id="form-message" class="form-success"></div>
+
+  </div>
+</div>
+
+<script src="../scripts/auth.js"></script>
+</body>
+</html>
