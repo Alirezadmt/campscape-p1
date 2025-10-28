@@ -541,9 +541,14 @@ a {
     cursor: pointer;
 }
 .place__like-icon{
+     cursor: pointer;
+  transition: all 0.3s ease;
+  fill: #fff;
+  stroke: #e76f51;
 }
 .place__like-icon--fill{
     fill: var(--primary-color);
+    stroke: #e76f51;
 }
 .place__price{
     background-color: var(--white);

@@ -1,5 +1,14 @@
 const navBtn = document.querySelector(".nav__btn")
 const navMenu = document.querySelector(".nav-menu")
+document.addEventListener('DOMContentLoaded', () => {
+  const likeIcons = document.querySelectorAll('.place__like-icon');
+
+  likeIcons.forEach(icon => {
+    icon.addEventListener('click', () => {
+      icon.classList.toggle('place__like-icon--fill');
+    });
+  });
+});
 
 let navOpen = false;
 navBtn.addEventListener("click", function () {

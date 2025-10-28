@@ -16,6 +16,10 @@ body {
   padding: 1rem;
 }
 
+.welcome{
+  text-align: center;
+}
+
 .auth-card {
   background: rgba(255, 255, 255, 0.15);
   backdrop-filter: blur(15px);
